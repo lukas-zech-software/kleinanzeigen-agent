@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Fails when the source code uses an API this project bans.
-# The reasons are in docs/adr/0001-model-access-through-adk.md.
+# The reasons are in docs/adr/0001-model-access-through-adk.md, and for the Interactions API in
+# docs/adr/0002-interactions-api-in-adk-2.4.0.md.
 # Usage: scripts/check-banned-apis.sh
 set -euo pipefail
 

@@ -74,7 +74,8 @@ Both need no API key. `scripts/verify-chain.sh` runs the guard and the version
 check on every branch, and the offline test on every solution branch.
 
 The rules behind the guard are in `AGENTS.md` under "ADK rules", and the
-reasons in [ADR 0001](docs/adr/0001-model-access-through-adk.md).
+reasons in [ADR 0001](docs/adr/0001-model-access-through-adk.md) and, for the
+Interactions API, [ADR 0002](docs/adr/0002-interactions-api-in-adk-2.4.0.md).
 
 ## Upgrading ADK
 
@@ -98,3 +99,8 @@ At every upgrade, check whether `adk eval` loads an agent file:
 `npx adk eval adk/publisher_agent.ts examples/evals/publisher.evalset.json --config_file_path examples/evals/test_config.json`
 on a chapter 3 branch. In ADK 2.3.0 it fails with `Cannot find module
 'file:///…'`. When it works, `scripts/run-evals.ts` gives way to it.
+
+At every upgrade, re-check the Interactions API with the three steps under
+"When to check again" in
+[ADR 0002](docs/adr/0002-interactions-api-in-adk-2.4.0.md). The ban stays
+until the maintainer lifts it in a new ADR.

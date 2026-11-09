@@ -39,9 +39,12 @@ help with a chapter, follow `AGENTS.md` and the `check-chapter` skill instead.
 ## Limits found by running it
 
 Each of these cost a failed run. The evidence is named in
-`docs/adr/0001-model-access-through-adk.md`.
+`docs/adr/0001-model-access-through-adk.md`, and for the Interactions API in
+`docs/adr/0002-interactions-api-in-adk-2.4.0.md`.
 
-- The Interactions API is banned. Never set `useInteractionsApi`.
+- The Interactions API is banned. Never set `useInteractionsApi`. In ADK
+  2.4.0 that path drops `outputSchema` and never sets `groundingMetadata`, and
+  it reports neither. At an ADK upgrade, re-check it as ADR 0002 describes.
 - No `GoogleGenAI` client. The model is a name, and ADK calls it.
 - `z.number().positive()`, `.gt()`, and `.lt()` in a schema that reaches the
   model make the Gemini API answer 400. Use `.min()` and `.max()`.

@@ -88,7 +88,8 @@ TypeScript in strict mode: relative imports end in `.js`.
 ## ADK rules
 
 These rules apply to every change of ADK code in this repository. The reasons
-are in [ADR 0001](docs/adr/0001-model-access-through-adk.md). When you change
+are in [ADR 0001](docs/adr/0001-model-access-through-adk.md), and for rule 5
+in [ADR 0002](docs/adr/0002-interactions-api-in-adk-2.4.0.md). When you change
 the tutorial's own ADK code, follow the `adk-typescript` skill: Claude Code
 loads it from `.claude/skills/adk-typescript/`, any other agent reads
 `.claude/skills/adk-typescript/SKILL.md`.
@@ -114,7 +115,9 @@ loads it from `.claude/skills/adk-typescript/`, any other agent reads
    language service of the editor where it is available, and otherwise
    `npm run typecheck`.
 5. **No Interactions API.** It is banned until the maintainer lifts the ban
-   by hand. This includes ADK's `useInteractionsApi` option.
+   by hand. This includes ADK's `useInteractionsApi` option. In ADK 2.4.0
+   that path drops an agent's `outputSchema` and the search results of
+   `GOOGLE_SEARCH`, without an error.
 6. **ADK is the only layer that calls the model.** Create no `GoogleGenAI`
    client. Give the model as a name. Take types from `@google/adk`. An import
    from `@google/genai` is allowed only when a value cannot be typed

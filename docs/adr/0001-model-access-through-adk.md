@@ -1,7 +1,8 @@
 # ADR 0001: Model access goes through ADK on `generateContent`
 
 Date: 2026-10-13
-Status: accepted
+Status: accepted. Decision 1 is superseded by
+[ADR 0002](0002-interactions-api-in-adk-2.4.0.md).
 Decided by: Lukas Zech (maintainer)
 
 ## Context
@@ -23,6 +24,9 @@ the probe run of 2026-10-13, kept in the maintainer's branch.
 ## Decisions
 
 ### 1. No Interactions API
+
+> Superseded by [ADR 0002](0002-interactions-api-in-adk-2.4.0.md), which
+> re-checked the ban against ADK 2.4.0. The ban stays, on new grounds.
 
 The project does not use the Gemini Interactions API, in ADK or anywhere else,
 until the maintainer lifts this ban by hand.
