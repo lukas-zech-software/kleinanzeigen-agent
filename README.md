@@ -1,5 +1,10 @@
 # Kleinanzeigen Agent: a hands-on ADK tutorial for TypeScript
 
+> [!WARNING]
+> **This project is suspended.** Work is on hold until the official
+> [Agent Development Kit documentation](https://adk.dev/) resolves its current
+> inconsistencies between the language implementations.
+
 [![Verify chain](https://github.com/lukas-zech-software/kleinanzeigen-agent/actions/workflows/verify-chain.yml/badge.svg?branch=main)](https://github.com/lukas-zech-software/kleinanzeigen-agent/actions/workflows/verify-chain.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Node.js 26 or newer](https://img.shields.io/badge/node-%E2%89%A5%2026-brightgreen.svg)](.nvmrc)
