@@ -29,6 +29,6 @@
     "typescript": "^7.0.2"
   },
   "overrides": {
-    "tedious": "^20.3.7"
+    "tedious": "^20.4.4"
   }
 }
